@@ -1,5 +1,26 @@
 @import "tailwindcss";
 
+@layer tailwind-base, primereact, tailwind-utilities;
+
+/* VITE ONLY: In "styled" mode you must add the PrimeReact Theme here. Do NOT include in "unstyled" mode */
+@import "primereact/resources/themes/lara-light-green/theme.css";
+
+/* NEXT.JS ONLY: In "styled" mode you must also add the layer(primereact) */
+@import "primereact/resources/themes/lara-light-green/theme.css"
+  layer(primereact);
+
+@import "primereact/resources/primereact.min.css";
+@import "primeicons/primeicons.css";
+
+@layer tailwind-base {
+  @tailwind base;
+}
+
+@layer tailwind-utilities {
+  @tailwind components;
+  @tailwind utilities;
+}
+
 :root {
   --background: #ffffff;
   --foreground: #171717;
@@ -12,15 +33,66 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
+/* @media (prefers-color-scheme: dark) {
   :root {
     --background: #0a0a0a;
     --foreground: #ededed;
   }
-}
+} */
 
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+.rg-cell {
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.rg-cell > div {
+  width: 100% !important;
+  height: 100% !important;
+  background-color: inherit !important;
+}
+
+.cell-with-comment {
+  @apply relative w-full h-full box-border bg-yellow-100;
+}
+
+.cell-with-comment::after {
+  content: "";
+  @apply absolute top-0 -right-1 w-0 h-0 border-t-[10px] border-t-red-500 border-l-[10px] border-l-transparent cursor-pointer;
+}
+
+/* Force tabs to appear at the bottom */
+.excel-tabs .p-tabview {
+  display: flex;
+  flex-direction: column-reverse; /* Panels first, then tabs */
+  height: 100%;
+}
+
+/* Tab navigation styling */
+.excel-tabs .p-tabview-nav {
+  @apply flex gap-1 bg-gray-200 px-2 py-1 border-t border-gray-300;
+}
+
+/* Inactive tab */
+.excel-tabs .p-tabview-nav-link {
+  @apply bg-gray-100 text-gray-700 px-4 py-2 border border-gray-300 rounded-t-md transition-all;
+}
+
+/* Active tab */
+.excel-tabs .p-tabview-nav li.p-highlight .p-tabview-nav-link {
+  @apply bg-white border-b-0 text-blue-600 font-semibold;
+}
+
+/* Panels */
+/* .excel-tabs .p-tabview-panels {
+  @apply border border-gray-300 border-b-0 rounded-b-none rounded-t-lg bg-white flex-1;
+} */
+
+.excel-tabs .p-tabview-panels {
+  display: none !important;
 }

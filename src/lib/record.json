@@ -1,0 +1,875 @@
+{
+  "sheets": {
+    "sheet1": {
+      "name": "FEC View",
+      "columns": [
+        { "id": "a", "name": "Brand", "width": 250 },
+        { "id": "b", "name": "Jan", "width": 100 },
+        { "id": "c", "name": "Feb", "width": 100 },
+        { "id": "d", "name": "Mar", "width": 100 },
+        { "id": "e", "name": "Apr", "width": 100 },
+        { "id": "f", "name": "May", "width": 100 },
+        { "id": "g", "name": "Jun", "width": 100 },
+        { "id": "h", "name": "Jul", "width": 100 },
+        { "id": "i", "name": "Aug", "width": 100 },
+        { "id": "j", "name": "Sep", "width": 100 },
+        { "id": "k", "name": "Oct", "width": 100 },
+        { "id": "l", "name": "Nov", "width": 100 },
+        { "id": "m", "name": "Dec", "width": 100 },
+        { "id": "n", "name": "Total", "width": 120 }
+      ],
+      "rows": [
+        {
+          "rowId": "row-1",
+          "cells": {
+            "a": { "type": "header", "text": "BAYER PAIN" },
+            "b": { "type": "header", "text": "Jan" },
+            "c": { "type": "header", "text": "Feb" },
+            "d": { "type": "header", "text": "Mar" },
+            "e": { "type": "header", "text": "Apr" },
+            "f": { "type": "header", "text": "May" },
+            "g": { "type": "header", "text": "Jun" },
+            "h": { "type": "header", "text": "Jul" },
+            "i": { "type": "header", "text": "Aug" },
+            "j": { "type": "header", "text": "Sep" },
+            "k": { "type": "header", "text": "Oct" },
+            "l": { "type": "header", "text": "Nov" },
+            "m": { "type": "header", "text": "Dec" },
+            "n": { "type": "header", "text": "Total" }
+          }
+        },
+        {
+          "rowId": "row-2",
+          "cells": {
+            "a": { "type": "text", "text": "2023 FEC" },
+            "b": { "type": "currency", "text": "$2,05,087" },
+            "c": { "type": "currency", "text": "$2,06,509" },
+            "d": { "type": "currency", "text": "$2,49,210" },
+            "e": { "type": "currency", "text": "$1,85,249" },
+            "f": { "type": "currency", "text": "$1,84,360" },
+            "g": { "type": "currency", "text": "$2,20,940" },
+            "h": { "type": "currency", "text": "$1,64,544" },
+            "i": { "type": "currency", "text": "$1,76,192" },
+            "j": { "type": "currency", "text": "$2,17,727" },
+            "k": { "type": "currency", "text": "$1,77,015" },
+            "l": { "type": "currency", "text": "$2,16,898" },
+            "m": { "type": "currency", "text": "$1,96,770" },
+            "n": { "type": "currency", "text": "$24,00,502" }
+          },
+          "comments": {
+            "n": "Sum of Jan–Dec"
+          }
+        },
+        {
+          "rowId": "row-3",
+          "cells": {
+            "a": { "type": "text", "text": "2024 FEC" },
+            "b": { "type": "currency", "text": "$1,74,116" },
+            "c": { "type": "currency", "text": "$1,76,553" },
+            "d": { "type": "currency", "text": "$2,10,007" },
+            "e": { "type": "currency", "text": "$1,70,952" },
+            "f": { "type": "currency", "text": "$1,72,071" },
+            "g": { "type": "currency", "text": "$2,12,309" },
+            "h": { "type": "currency", "text": "$1,71,051" },
+            "i": { "type": "currency", "text": "$1,74,906" },
+            "j": { "type": "currency", "text": "$2,28,860" },
+            "k": { "type": "currency", "text": "$1,79,881" },
+            "l": { "type": "currency", "text": "$2,07,970" },
+            "m": { "type": "currency", "text": "$1,73,368" },
+            "n": { "type": "currency", "text": "$22,52,043" }
+          },
+          "comments": {
+          }
+        },
+        {
+          "rowId": "row-4",
+          "cells": {
+            "a": { "type": "text", "text": "2025 FEC Forecast" },
+            "b": { "type": "currency", "text": "$1,74,116" },
+            "c": { "type": "currency", "text": "$1,76,553" },
+            "d": { "type": "currency", "text": "$2,10,007" },
+            "e": { "type": "currency", "text": "$1,70,952" },
+            "f": { "type": "currency", "text": "$1,72,071" },
+            "g": { "type": "currency", "text": "$2,12,309" },
+            "h": { "type": "currency", "text": "$1,62,498" },
+            "i": { "type": "currency", "text": "$1,67,910" },
+            "j": { "type": "currency", "text": "$2,19,706" },
+            "k": { "type": "currency", "text": "$1,76,284" },
+            "l": { "type": "currency", "text": "$2,07,970" },
+            "m": { "type": "currency", "text": "$1,73,368" },
+            "n": { "type": "currency", "text": "$22,23,743" }
+          },
+          "comments": {
+            "n": "Sum of Jan–Dec"
+          }
+        },
+        {
+          "rowId": "row-5",
+          "cells": {
+            "a": { "type": "text", "text": "2025 FEC ACTUAL" },
+            "b": { "type": "currency", "text": "$1,71,332" },
+            "c": { "type": "currency", "text": "$1,73,748" },
+            "d": { "type": "currency", "text": "$2,16,456" },
+            "e": { "type": "currency", "text": "$1,67,527" },
+            "f": { "type": "currency", "text": "$1,65,120" },
+            "g": { "type": "currency", "text": "$1,91,384" },
+            "h": { "type": "currency", "text": "$0" },
+            "i": { "type": "currency", "text": "$0" },
+            "j": { "type": "currency", "text": "$0" },
+            "k": { "type": "currency", "text": "$0" },
+            "l": { "type": "currency", "text": "$0" },
+            "m": { "type": "currency", "text": "$0" },
+            "n": { "type": "currency", "text": "$10,85,568" }
+          },
+          "comments": {
+            "n": "Sum of Jan–Dec"
+          }
+        },
+        {
+          "rowId": "row-6",
+          "cells": {
+            "a": { "type": "text", "text": "2025 FEC ACTUAL + BOY FCST" },
+            "b": { "type": "currency", "text": "$1,71,332" },
+            "c": { "type": "currency", "text": "$1,73,748" },
+            "d": { "type": "currency", "text": "$2,16,456" },
+            "e": { "type": "currency", "text": "$1,67,527" },
+            "f": { "type": "currency", "text": "$1,65,120" },
+            "g": { "type": "currency", "text": "$1,91,384" },
+            "h": { "type": "currency", "text": "$1,62,498" },
+            "i": { "type": "currency", "text": "$1,67,910" },
+            "j": { "type": "currency", "text": "$2,19,706" },
+            "k": { "type": "currency", "text": "$1,76,284" },
+            "l": { "type": "currency", "text": "$2,07,970" },
+            "m": { "type": "currency", "text": "$1,73,368" },
+            "n": { "type": "currency", "text": "$21,93,303" }
+          },
+          "comments": {
+            "n": "Sum of Jan–Dec"
+          }
+        },
+        {
+          "rowId": "row-7",
+          "cells": {
+            "a": { "type": "text", "text": "Weekly Run Rate" },
+            "b": { "type": "currency", "text": "$42,833" },
+            "c": { "type": "currency", "text": "$43,437" },
+            "d": { "type": "currency", "text": "$43,291" },
+            "e": { "type": "currency", "text": "$41,882" },
+            "f": { "type": "currency", "text": "$41,280" },
+            "g": { "type": "currency", "text": "$38,277" },
+            "h": { "type": "currency", "text": "$40,625" },
+            "i": { "type": "currency", "text": "$41,977" },
+            "j": { "type": "currency", "text": "$43,941" },
+            "k": { "type": "currency", "text": "$44,071" },
+            "l": { "type": "currency", "text": "$41,594" },
+            "m": { "type": "currency", "text": "$43,342" },
+            "n": { "type": "currency", "text": "$5,06,550" }
+          },
+          "comments": {
+            "n": "Sum of Jan–Dec"
+          }
+        },
+        {
+          "rowId": "row-8",
+          "cells": {
+            "a": { "type": "text", "text": "% FCST vs YA" },
+            "b": { "type": "percent", "text": "0%" },
+            "c": { "type": "percent", "text": "0%" },
+            "d": { "type": "percent", "text": "0%" },
+            "e": { "type": "percent", "text": "0%" },
+            "f": { "type": "percent", "text": "0%" },
+            "g": { "type": "percent", "text": "0%" },
+            "h": { "type": "percent", "text": "-5%" },
+            "i": { "type": "percent", "text": "-4%" },
+            "j": { "type": "percent", "text": "-4%" },
+            "k": { "type": "percent", "text": "-2%" },
+            "l": { "type": "percent", "text": "0%" },
+            "m": { "type": "percent", "text": "0%" },
+            "n": { "type": "percent", "text": "-1%" }
+          },
+          "comments": {
+            "n": "Sum of Jan–Dec"
+          }
+        },
+        {
+          "rowId": "row-9",
+          "cells": {
+            "a": { "type": "text", "text": "% ACTUAL vs YA" },
+            "b": { "type": "percent", "text": "-2%" },
+            "c": { "type": "percent", "text": "-2%" },
+            "d": { "type": "percent", "text": "3%" },
+            "e": { "type": "percent", "text": "-2%" },
+            "f": { "type": "percent", "text": "-4%" },
+            "g": { "type": "percent", "text": "-10%" },
+            "h": { "type": "percent", "text": "-5%" },
+            "i": { "type": "percent", "text": "-4%" },
+            "j": { "type": "percent", "text": "-4%" },
+            "k": { "type": "percent", "text": "-2%" },
+            "l": { "type": "percent", "text": "0%" },
+            "m": { "type": "percent", "text": "0%" },
+            "n": { "type": "percent", "text": "-3%" }
+          },
+          "comments": {
+            "n": "Sum of Jan–Dec"
+          }
+        },
+        {
+          "rowId": "row-10",
+          "cells": {
+            "a": { "type": "text", "text": "Consumption Drivers" },
+            "b": { "type": "currency", "text": "$0" },
+            "c": { "type": "currency", "text": "$0" },
+            "d": { "type": "currency", "text": "$0" },
+            "e": { "type": "currency", "text": "$0" },
+            "f": { "type": "currency", "text": "$0" },
+            "g": { "type": "currency", "text": "$0" },
+            "h": { "type": "currency", "text": "-$8,553" },
+            "i": { "type": "currency", "text": "-$6,996" },
+            "j": { "type": "currency", "text": "-$9,154" },
+            "k": { "type": "currency", "text": "-$3,598" },
+            "l": { "type": "currency", "text": "$0" },
+            "m": { "type": "currency", "text": "$0" },
+            "n": { "type": "currency", "text": "-$28,301" }
+          },
+          "comments": {
+            "n": "Sum of Jan–Dec"
+          }
+        },
+        {
+          "rowId": "row-11",
+          "cells": {
+            "a": { "type": "text", "text": "New Items" },
+            "b": { "type": "currency", "text": "" },
+            "c": { "type": "currency", "text": "" },
+            "d": { "type": "currency", "text": "" },
+            "e": { "type": "currency", "text": "" },
+            "f": { "type": "currency", "text": "" },
+            "g": { "type": "currency", "text": "" },
+            "h": { "type": "currency", "text": "" },
+            "i": { "type": "currency", "text": "" },
+            "j": { "type": "currency", "text": "" },
+            "k": { "type": "currency", "text": "" },
+            "l": { "type": "currency", "text": "" },
+            "m": { "type": "currency", "text": "" },
+            "n": { "type": "currency", "text": "$0" }
+          },
+          "comments": {
+            "n": "Sum of Jan–Dec"
+          }
+        },
+        {
+          "rowId": "row-12",
+          "cells": {
+            "a": { "type": "text", "text": "Deletes" },
+            "b": { "type": "currency", "text": "" },
+            "c": { "type": "currency", "text": "" },
+            "d": { "type": "currency", "text": "" },
+            "e": { "type": "currency", "text": "" },
+            "f": { "type": "currency", "text": "" },
+            "g": { "type": "currency", "text": "" },
+            "h": { "type": "currency", "text": "" },
+            "i": { "type": "currency", "text": "" },
+            "j": { "type": "currency", "text": "" },
+            "k": { "type": "currency", "text": "" },
+            "l": { "type": "currency", "text": "" },
+            "m": { "type": "currency", "text": "" },
+            "n": { "type": "currency", "text": "$0" }
+          },
+          "comments": {
+            "n": "Sum of Jan–Dec"
+          }
+        },
+        {
+          "rowId": "row-13",
+          "cells": {
+            "a": { "type": "text", "text": "POG" },
+            "b": { "type": "currency", "text": "" },
+            "c": { "type": "currency", "text": "" },
+            "d": { "type": "currency", "text": "" },
+            "e": { "type": "currency", "text": "" },
+            "f": { "type": "currency", "text": "" },
+            "g": { "type": "currency", "text": "" },
+            "h": { "type": "currency", "text": "" },
+            "i": { "type": "currency", "text": "" },
+            "j": { "type": "currency", "text": "" },
+            "k": { "type": "currency", "text": "" },
+            "l": { "type": "currency", "text": "" },
+            "m": { "type": "currency", "text": "" },
+            "n": { "type": "currency", "text": "$0" }
+          },
+          "comments": {
+            "n": "Sum of Jan–Dec"
+          }
+        },
+        {
+          "rowId": "row-14",
+          "cells": {
+            "a": { "type": "text", "text": "Price Increase/PPA/MAP" },
+            "b": { "type": "currency", "text": "" },
+            "c": { "type": "currency", "text": "" },
+            "d": { "type": "currency", "text": "" },
+            "e": { "type": "currency", "text": "" },
+            "f": { "type": "currency", "text": "" },
+            "g": { "type": "currency", "text": "" },
+            "h": { "type": "currency", "text": "" },
+            "i": { "type": "currency", "text": "" },
+            "j": { "type": "currency", "text": "" },
+            "k": { "type": "currency", "text": "" },
+            "l": { "type": "currency", "text": "" },
+            "m": { "type": "currency", "text": "" },
+            "n": { "type": "currency", "text": "$0" }
+          },
+          "comments": {
+            "n": "Sum of Jan–Dec"
+          }
+        },
+        {
+          "rowId": "row-15",
+          "cells": {
+            "a": { "type": "text", "text": "Promotions/Marketing" },
+            "b": { "type": "currency", "text": "" },
+            "c": { "type": "currency", "text": "" },
+            "d": { "type": "currency", "text": "" },
+            "e": { "type": "currency", "text": "" },
+            "f": { "type": "currency", "text": "" },
+            "g": { "type": "currency", "text": "" },
+            "h": { "type": "currency", "text": "" },
+            "i": { "type": "currency", "text": "" },
+            "j": { "type": "currency", "text": "" },
+            "k": { "type": "currency", "text": "" },
+            "l": { "type": "currency", "text": "" },
+            "m": { "type": "currency", "text": "" },
+            "n": { "type": "currency", "text": "$0" }
+          },
+          "comments": {
+            "n": "Sum of Jan–Dec"
+          }
+        },
+        {
+          "rowId": "row-16",
+          "cells": {
+            "a": { "type": "text", "text": "Competitive Threats" },
+            "b": { "type": "currency", "text": "" },
+            "c": { "type": "currency", "text": "" },
+            "d": { "type": "currency", "text": "" },
+            "e": { "type": "currency", "text": "" },
+            "f": { "type": "currency", "text": "" },
+            "g": { "type": "currency", "text": "" },
+            "h": { "type": "currency", "text": "" },
+            "i": { "type": "currency", "text": "" },
+            "j": { "type": "currency", "text": "" },
+            "k": { "type": "currency", "text": "" },
+            "l": { "type": "currency", "text": "" },
+            "m": { "type": "currency", "text": "" },
+            "n": { "type": "currency", "text": "$0" }
+          },
+          "comments": {
+            "n": "Sum of Jan–Dec"
+          }
+        },
+        {
+          "rowId": "row-17",
+          "cells": {
+            "a": { "type": "text", "text": "Other" },
+            "b": { "type": "currency", "text": "" },
+            "c": { "type": "currency", "text": "" },
+            "d": { "type": "currency", "text": "" },
+            "e": { "type": "currency", "text": "" },
+            "f": { "type": "currency", "text": "" },
+            "g": { "type": "currency", "text": "" },
+            "h": { "type": "currency", "text": "" },
+            "i": { "type": "currency", "text": "" },
+            "j": { "type": "currency", "text": "" },
+            "k": { "type": "currency", "text": "" },
+            "l": { "type": "currency", "text": "" },
+            "m": { "type": "currency", "text": "" },
+            "n": { "type": "currency", "text": "$0" }
+          },
+          "comments": {
+            "n": "Sum of Jan–Dec"
+          }
+        },
+        {
+          "rowId": "row-18",
+          "cells": {
+            "a": { "type": "text", "text": "Base Trends $" },
+            "b": { "type": "currency", "text": "$0" },
+            "c": { "type": "currency", "text": "$0" },
+            "d": { "type": "currency", "text": "$0" },
+            "e": { "type": "currency", "text": "$0" },
+            "f": { "type": "currency", "text": "$0" },
+            "g": { "type": "currency", "text": "$0" },
+            "h": { "type": "currency", "text": "-$8,553" },
+            "i": { "type": "currency", "text": "-$6,996" },
+            "j": { "type": "currency", "text": "-$9,154" },
+            "k": { "type": "currency", "text": "-$3,598" },
+            "l": { "type": "currency", "text": "$0" },
+            "m": { "type": "currency", "text": "$0" },
+            "n": { "type": "currency", "text": "-$28,301" }
+          },
+          "comments": {
+            "n": "Sum of Jan–Dec"
+          }
+        },
+        {
+          "rowId": "row-19",
+          "cells": {
+            "a": { "type": "text", "text": "Base Trends %" },
+            "b": { "type": "currency", "text": "" },
+            "c": { "type": "currency", "text": "" },
+            "d": { "type": "currency", "text": "" },
+            "e": { "type": "currency", "text": "" },
+            "f": { "type": "currency", "text": "" },
+            "g": { "type": "currency", "text": "" },
+            "h": { "type": "currency", "text": "-5.0%" },
+            "i": { "type": "currency", "text": "-4.0%" },
+            "j": { "type": "currency", "text": "-4.0%" },
+            "k": { "type": "currency", "text": "-2.0%" },
+            "l": { "type": "currency", "text": "" },
+            "m": { "type": "currency", "text": "" },
+            "n": { "type": "currency", "text": "" }
+          },
+          "comments": {
+            "n": "Sum of Jan–Dec"
+          }
+        }
+      ]
+    },
+    "sheet2": {
+      "name": "PAIN",
+      "columns": [
+        { "id": "a", "name": "Brand", "width": 250 },
+        { "id": "b", "name": "Jan", "width": 100 },
+        { "id": "c", "name": "Feb", "width": 100 },
+        { "id": "d", "name": "Mar", "width": 100 },
+        { "id": "e", "name": "Apr", "width": 100 },
+        { "id": "f", "name": "May", "width": 100 },
+        { "id": "g", "name": "Jun", "width": 100 },
+        { "id": "h", "name": "Jul", "width": 100 },
+        { "id": "i", "name": "Aug", "width": 100 },
+        { "id": "j", "name": "Sep", "width": 100 },
+        { "id": "k", "name": "Oct", "width": 100 },
+        { "id": "l", "name": "Nov", "width": 100 },
+        { "id": "m", "name": "Dec", "width": 100 },
+        { "id": "n", "name": "Total", "width": 120 }
+      ],
+      "rows": [
+        {
+          "rowId": "row-1",
+          "cells": {
+            "a": { "type": "header", "text": "PAIN" },
+            "b": { "type": "header", "text": "Jan" },
+            "c": { "type": "header", "text": "Feb" },
+            "d": { "type": "header", "text": "Mar" },
+            "e": { "type": "header", "text": "Apr" },
+            "f": { "type": "header", "text": "May" },
+            "g": { "type": "header", "text": "Jun" },
+            "h": { "type": "header", "text": "Jul" },
+            "i": { "type": "header", "text": "Aug" },
+            "j": { "type": "header", "text": "Sep" },
+            "k": { "type": "header", "text": "Oct" },
+            "l": { "type": "header", "text": "Nov" },
+            "m": { "type": "header", "text": "Dec" },
+            "n": { "type": "header", "text": "Total" }
+          }
+        },
+        {
+          "rowId": "row-2",
+          "cells": {
+            "a": { "type": "text", "text": "2023 FEC" },
+            "b": { "type": "currency", "text": "$2,05,087" },
+            "c": { "type": "currency", "text": "$2,06,509" },
+            "d": { "type": "currency", "text": "$2,49,210" },
+            "e": { "type": "currency", "text": "$1,85,249" },
+            "f": { "type": "currency", "text": "$1,84,360" },
+            "g": { "type": "currency", "text": "$2,20,940" },
+            "h": { "type": "currency", "text": "$1,64,544" },
+            "i": { "type": "currency", "text": "$1,76,192" },
+            "j": { "type": "currency", "text": "$2,17,727" },
+            "k": { "type": "currency", "text": "$1,77,015" },
+            "l": { "type": "currency", "text": "$2,16,898" },
+            "m": { "type": "currency", "text": "$1,96,770" },
+            "n": { "type": "currency", "text": "$24,00,502" }
+          },
+          "comments": {
+
+           "n": "Sum of Jan–Dec"
+          }
+        },
+        {
+          "rowId": "row-3",
+          "cells": {
+            "a": { "type": "text", "text": "2024 FEC" },
+            "b": { "type": "currency", "text": "$1,74,116" },
+            "c": { "type": "currency", "text": "$1,76,553" },
+            "d": { "type": "currency", "text": "$2,10,007" },
+            "e": { "type": "currency", "text": "$1,70,952" },
+            "f": { "type": "currency", "text": "$1,72,071" },
+            "g": { "type": "currency", "text": "$2,12,309" },
+            "h": { "type": "currency", "text": "$1,71,051" },
+            "i": { "type": "currency", "text": "$1,74,906" },
+            "j": { "type": "currency", "text": "$2,28,860" },
+            "k": { "type": "currency", "text": "$1,79,881" },
+            "l": { "type": "currency", "text": "$2,07,970" },
+            "m": { "type": "currency", "text": "$1,73,368" },
+            "n": { "type": "currency", "text": "$22,52,043" }
+          },
+          "comments": {
+          }
+        },
+        {
+          "rowId": "row-4",
+          "cells": {
+            "a": { "type": "text", "text": "2025 FEC Forecast" },
+            "b": { "type": "currency", "text": "$1,74,116" },
+            "c": { "type": "currency", "text": "$1,76,553" },
+            "d": { "type": "currency", "text": "$2,10,007" },
+            "e": { "type": "currency", "text": "$1,70,952" },
+            "f": { "type": "currency", "text": "$1,72,071" },
+            "g": { "type": "currency", "text": "$2,12,309" },
+            "h": { "type": "currency", "text": "$1,62,498" },
+            "i": { "type": "currency", "text": "$1,67,910" },
+            "j": { "type": "currency", "text": "$2,19,706" },
+            "k": { "type": "currency", "text": "$1,76,284" },
+            "l": { "type": "currency", "text": "$2,07,970" },
+            "m": { "type": "currency", "text": "$1,73,368" },
+            "n": { "type": "currency", "text": "$22,23,743" }
+          },
+          "comments": {
+            
+          }
+        },
+        {
+          "rowId": "row-5",
+          "cells": {
+            "a": { "type": "text", "text": "2025 FEC ACTUAL" },
+            "b": { "type": "currency", "text": "$1,71,332" },
+            "c": { "type": "currency", "text": "$1,73,748" },
+            "d": { "type": "currency", "text": "$2,16,456" },
+            "e": { "type": "currency", "text": "$1,67,527" },
+            "f": { "type": "currency", "text": "$1,65,120" },
+            "g": { "type": "currency", "text": "$1,91,384" },
+            "h": { "type": "currency", "text": "$0" },
+            "i": { "type": "currency", "text": "$0" },
+            "j": { "type": "currency", "text": "$0" },
+            "k": { "type": "currency", "text": "$0" },
+            "l": { "type": "currency", "text": "$0" },
+            "m": { "type": "currency", "text": "$0" },
+            "n": { "type": "currency", "text": "$10,85,568" }
+          },
+          "comments": {
+            
+          }
+        },
+        {
+          "rowId": "row-6",
+          "cells": {
+            "a": { "type": "text", "text": "2025 FEC ACTUAL + BOY FCST" },
+            "b": { "type": "currency", "text": "$1,71,332" },
+            "c": { "type": "currency", "text": "$1,73,748" },
+            "d": { "type": "currency", "text": "$2,16,456" },
+            "e": { "type": "currency", "text": "$1,67,527" },
+            "f": { "type": "currency", "text": "$1,65,120" },
+            "g": { "type": "currency", "text": "$1,91,384" },
+            "h": { "type": "currency", "text": "$1,62,498" },
+            "i": { "type": "currency", "text": "$1,67,910" },
+            "j": { "type": "currency", "text": "$2,19,706" },
+            "k": { "type": "currency", "text": "$1,76,284" },
+            "l": { "type": "currency", "text": "$2,07,970" },
+            "m": { "type": "currency", "text": "$1,73,368" },
+            "n": { "type": "currency", "text": "$21,93,303" }
+          },
+          "comments": {
+            
+          }
+        },
+        {
+          "rowId": "row-7",
+          "cells": {
+            "a": { "type": "text", "text": "Weekly Run Rate" },
+            "b": { "type": "currency", "text": "$42,833" },
+            "c": { "type": "currency", "text": "$43,437" },
+            "d": { "type": "currency", "text": "$43,291" },
+            "e": { "type": "currency", "text": "$41,882" },
+            "f": { "type": "currency", "text": "$41,280" },
+            "g": { "type": "currency", "text": "$38,277" },
+            "h": { "type": "currency", "text": "$40,625" },
+            "i": { "type": "currency", "text": "$41,977" },
+            "j": { "type": "currency", "text": "$43,941" },
+            "k": { "type": "currency", "text": "$44,071" },
+            "l": { "type": "currency", "text": "$41,594" },
+            "m": { "type": "currency", "text": "$43,342" },
+            "n": { "type": "currency", "text": "$5,06,550" }
+          },
+          "comments": {
+            
+          }
+        },
+        {
+          "rowId": "row-8",
+          "cells": {
+            "a": { "type": "text", "text": "% FCST vs YA" },
+            "b": { "type": "percent", "text": "0%" },
+            "c": { "type": "percent", "text": "0%" },
+            "d": { "type": "percent", "text": "0%" },
+            "e": { "type": "percent", "text": "0%" },
+            "f": { "type": "percent", "text": "0%" },
+            "g": { "type": "percent", "text": "0%" },
+            "h": { "type": "percent", "text": "-5%" },
+            "i": { "type": "percent", "text": "-4%" },
+            "j": { "type": "percent", "text": "-4%" },
+            "k": { "type": "percent", "text": "-2%" },
+            "l": { "type": "percent", "text": "0%" },
+            "m": { "type": "percent", "text": "0%" },
+            "n": { "type": "percent", "text": "-1%" }
+          },
+          "comments": {
+            
+          }
+        },
+        {
+          "rowId": "row-9",
+          "cells": {
+            "a": { "type": "text", "text": "% ACTUAL vs YA" },
+            "b": { "type": "percent", "text": "-2%" },
+            "c": { "type": "percent", "text": "-2%" },
+            "d": { "type": "percent", "text": "3%" },
+            "e": { "type": "percent", "text": "-2%" },
+            "f": { "type": "percent", "text": "-4%" },
+            "g": { "type": "percent", "text": "-10%" },
+            "h": { "type": "percent", "text": "-5%" },
+            "i": { "type": "percent", "text": "-4%" },
+            "j": { "type": "percent", "text": "-4%" },
+            "k": { "type": "percent", "text": "-2%" },
+            "l": { "type": "percent", "text": "0%" },
+            "m": { "type": "percent", "text": "0%" },
+            "n": { "type": "percent", "text": "-3%" }
+          },
+          "comments": {
+            
+          }
+        },
+        {
+          "rowId": "row-10",
+          "cells": {
+            "a": { "type": "text", "text": "Consumption Drivers" },
+            "b": { "type": "currency", "text": "$0" },
+            "c": { "type": "currency", "text": "$0" },
+            "d": { "type": "currency", "text": "$0" },
+            "e": { "type": "currency", "text": "$0" },
+            "f": { "type": "currency", "text": "$0" },
+            "g": { "type": "currency", "text": "$0" },
+            "h": { "type": "currency", "text": "-$8,553" },
+            "i": { "type": "currency", "text": "-$6,996" },
+            "j": { "type": "currency", "text": "-$9,154" },
+            "k": { "type": "currency", "text": "-$3,598" },
+            "l": { "type": "currency", "text": "$0" },
+            "m": { "type": "currency", "text": "$0" },
+            "n": { "type": "currency", "text": "-$28,301" }
+          },
+          "comments": {
+            
+          }
+        },
+        {
+          "rowId": "row-11",
+          "cells": {
+            "a": { "type": "text", "text": "New Items" },
+            "b": { "type": "currency", "text": "" },
+            "c": { "type": "currency", "text": "" },
+            "d": { "type": "currency", "text": "" },
+            "e": { "type": "currency", "text": "" },
+            "f": { "type": "currency", "text": "" },
+            "g": { "type": "currency", "text": "" },
+            "h": { "type": "currency", "text": "" },
+            "i": { "type": "currency", "text": "" },
+            "j": { "type": "currency", "text": "" },
+            "k": { "type": "currency", "text": "" },
+            "l": { "type": "currency", "text": "" },
+            "m": { "type": "currency", "text": "" },
+            "n": { "type": "currency", "text": "$0" }
+          },
+          "comments": {
+            
+          }
+        },
+        {
+          "rowId": "row-12",
+          "cells": {
+            "a": { "type": "text", "text": "Deletes" },
+            "b": { "type": "currency", "text": "" },
+            "c": { "type": "currency", "text": "" },
+            "d": { "type": "currency", "text": "" },
+            "e": { "type": "currency", "text": "" },
+            "f": { "type": "currency", "text": "" },
+            "g": { "type": "currency", "text": "" },
+            "h": { "type": "currency", "text": "" },
+            "i": { "type": "currency", "text": "" },
+            "j": { "type": "currency", "text": "" },
+            "k": { "type": "currency", "text": "" },
+            "l": { "type": "currency", "text": "" },
+            "m": { "type": "currency", "text": "" },
+            "n": { "type": "currency", "text": "$0" }
+          },
+          "comments": {
+            
+          }
+        },
+        {
+          "rowId": "row-13",
+          "cells": {
+            "a": { "type": "text", "text": "POG" },
+            "b": { "type": "currency", "text": "" },
+            "c": { "type": "currency", "text": "" },
+            "d": { "type": "currency", "text": "" },
+            "e": { "type": "currency", "text": "" },
+            "f": { "type": "currency", "text": "" },
+            "g": { "type": "currency", "text": "" },
+            "h": { "type": "currency", "text": "" },
+            "i": { "type": "currency", "text": "" },
+            "j": { "type": "currency", "text": "" },
+            "k": { "type": "currency", "text": "" },
+            "l": { "type": "currency", "text": "" },
+            "m": { "type": "currency", "text": "" },
+            "n": { "type": "currency", "text": "$0" }
+          },
+          "comments": {
+            
+          }
+        },
+        {
+          "rowId": "row-14",
+          "cells": {
+            "a": { "type": "text", "text": "Price Increase/PPA/MAP" },
+            "b": { "type": "currency", "text": "" },
+            "c": { "type": "currency", "text": "" },
+            "d": { "type": "currency", "text": "" },
+            "e": { "type": "currency", "text": "" },
+            "f": { "type": "currency", "text": "" },
+            "g": { "type": "currency", "text": "" },
+            "h": { "type": "currency", "text": "" },
+            "i": { "type": "currency", "text": "" },
+            "j": { "type": "currency", "text": "" },
+            "k": { "type": "currency", "text": "" },
+            "l": { "type": "currency", "text": "" },
+            "m": { "type": "currency", "text": "" },
+            "n": { "type": "currency", "text": "$0" }
+          },
+          "comments": {
+            
+          }
+        },
+        {
+          "rowId": "row-15",
+          "cells": {
+            "a": { "type": "text", "text": "Promotions/Marketing" },
+            "b": { "type": "currency", "text": "" },
+            "c": { "type": "currency", "text": "" },
+            "d": { "type": "currency", "text": "" },
+            "e": { "type": "currency", "text": "" },
+            "f": { "type": "currency", "text": "" },
+            "g": { "type": "currency", "text": "" },
+            "h": { "type": "currency", "text": "" },
+            "i": { "type": "currency", "text": "" },
+            "j": { "type": "currency", "text": "" },
+            "k": { "type": "currency", "text": "" },
+            "l": { "type": "currency", "text": "" },
+            "m": { "type": "currency", "text": "" },
+            "n": { "type": "currency", "text": "$0" }
+          },
+          "comments": {
+            
+          }
+        },
+        {
+          "rowId": "row-16",
+          "cells": {
+            "a": { "type": "text", "text": "Competitive Threats" },
+            "b": { "type": "currency", "text": "" },
+            "c": { "type": "currency", "text": "" },
+            "d": { "type": "currency", "text": "" },
+            "e": { "type": "currency", "text": "" },
+            "f": { "type": "currency", "text": "" },
+            "g": { "type": "currency", "text": "" },
+            "h": { "type": "currency", "text": "" },
+            "i": { "type": "currency", "text": "" },
+            "j": { "type": "currency", "text": "" },
+            "k": { "type": "currency", "text": "" },
+            "l": { "type": "currency", "text": "" },
+            "m": { "type": "currency", "text": "" },
+            "n": { "type": "currency", "text": "$0" }
+          },
+          "comments": {
+            
+          }
+        },
+        {
+          "rowId": "row-17",
+          "cells": {
+            "a": { "type": "text", "text": "Other" },
+            "b": { "type": "currency", "text": "" },
+            "c": { "type": "currency", "text": "" },
+            "d": { "type": "currency", "text": "" },
+            "e": { "type": "currency", "text": "" },
+            "f": { "type": "currency", "text": "" },
+            "g": { "type": "currency", "text": "" },
+            "h": { "type": "currency", "text": "" },
+            "i": { "type": "currency", "text": "" },
+            "j": { "type": "currency", "text": "" },
+            "k": { "type": "currency", "text": "" },
+            "l": { "type": "currency", "text": "" },
+            "m": { "type": "currency", "text": "" },
+            "n": { "type": "currency", "text": "$0" }
+          },
+          "comments": {
+            
+          }
+        },
+        {
+          "rowId": "row-18",
+          "cells": {
+            "a": { "type": "text", "text": "Base Trends $" },
+            "b": { "type": "currency", "text": "$0" },
+            "c": { "type": "currency", "text": "$0" },
+            "d": { "type": "currency", "text": "$0" },
+            "e": { "type": "currency", "text": "$0" },
+            "f": { "type": "currency", "text": "$0" },
+            "g": { "type": "currency", "text": "$0" },
+            "h": { "type": "currency", "text": "-$8,553" },
+            "i": { "type": "currency", "text": "-$6,996" },
+            "j": { "type": "currency", "text": "-$9,154" },
+            "k": { "type": "currency", "text": "-$3,598" },
+            "l": { "type": "currency", "text": "$0" },
+            "m": { "type": "currency", "text": "$0" },
+            "n": { "type": "currency", "text": "-$28,301" }
+          },
+          "comments": {
+            
+          }
+        },
+        {
+          "rowId": "row-19",
+          "cells": {
+            "a": { "type": "text", "text": "Base Trends %" },
+            "b": { "type": "currency", "text": "" },
+            "c": { "type": "currency", "text": "" },
+            "d": { "type": "currency", "text": "" },
+            "e": { "type": "currency", "text": "" },
+            "f": { "type": "currency", "text": "" },
+            "g": { "type": "currency", "text": "" },
+            "h": { "type": "currency", "text": "-5.0%" },
+            "i": { "type": "currency", "text": "-4.0%" },
+            "j": { "type": "currency", "text": "-4.0%" },
+            "k": { "type": "currency", "text": "-2.0%" },
+            "l": { "type": "currency", "text": "" },
+            "m": { "type": "currency", "text": "" },
+            "n": { "type": "currency", "text": "" }
+          },
+          "comments": {
+            
+          }
+        }
+      ]
+    }
+  }
+}
